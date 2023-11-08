@@ -15,7 +15,7 @@
 
 - 스웨거 문서화 하다가 늦게 잤다. 그래도 5시간 30분정도는 잤다!
 - 아침 못먹었다 ㅜㅜ
-- [[회의 해볼까요?](https://www.notion.so/413843cfab3f4358a9c8ed438a6a0883?pvs=21)](https://www.notion.so/413843cfab3f4358a9c8ed438a6a0883?pvs=21) → 오늘 이거 할거임
+- [[회의 해볼까요?](https://www.notion.so/413843cfab3f4358a9c8ed438a6a0883?pvs=21)] → 오늘 이거 할거임
 
 ## 이성인
 
