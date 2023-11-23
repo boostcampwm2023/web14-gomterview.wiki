@@ -1,8 +1,6 @@
 > NDD 팀은 노션으로 모든 문서화를 관리하고 있습니다!
 # [NDD 노션](https://noon-raver-863.notion.site/6a2d36f9667649e7acc2eda56eea0e69?pvs=4)
 
-# 곰터뷰
-
 ## 곰터뷰는 어떤 서비스인가요?
 
 <img width="1495" alt="image" src="https://github.com/boostcampwm2023/web14-gomterview/assets/57657868/009b50e8-6dd6-4dda-8169-d9718038af1f">
